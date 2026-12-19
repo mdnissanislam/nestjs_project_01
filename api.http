@@ -1,0 +1,13 @@
+GET http://localhost:3000
+
+### Get all user
+GET http://localhost:3000/user
+
+### Get all user by name
+GET http://localhost:3000/user?name=faisul
+
+### Get user by id
+GET http://localhost:3000/user/1
+
+### Get user by city
+GET http://localhost:3000/user?city=Phoenix
